@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · 菜岛 MenuStack / Privacy Policy</title>
+<style>
+  :root {
+    --ink: #1f2440;
+    --sub: #5b6280;
+    --accent: #d97736;
+    --paper: #ffffff;
+    --bg: #f7f6f3;
+    --line: #e8e5df;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; }
+  header { padding: 56px 0 32px; }
+  .mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 54px; height: 54px; border-radius: 16px;
+    background: linear-gradient(145deg, #e89a5c, #c96526);
+    color: #fff; margin-bottom: 18px;
+  }
+  .mark svg { width: 30px; height: 30px; }
+  h1 { font-size: 30px; line-height: 1.3; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .meta { color: var(--sub); font-size: 14px; }
+  .langbar { display: flex; gap: 6px; margin-top: 18px; }
+  .langbar button {
+    font: inherit; font-size: 13px; font-weight: 600;
+    padding: 6px 16px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--paper); color: var(--sub);
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .langbar button.active {
+    background: var(--accent); border-color: var(--accent); color: #fff;
+  }
+  .card {
+    background: var(--paper); border-radius: 18px; padding: 28px 30px;
+    box-shadow: 0 1px 3px rgba(31,36,64,.04), 0 8px 24px rgba(31,36,64,.04);
+  }
+  h2 { font-size: 19px; margin: 34px 0 12px; padding-top: 8px; }
+  h2:first-child { margin-top: 0; }
+  p { margin: 0 0 14px; font-size: 15.5px; }
+  ul { margin: 0 0 14px; padding-left: 22px; font-size: 15.5px; }
+  li { margin-bottom: 6px; }
+  .callout {
+    background: #fdf4ec; border-left: 4px solid var(--accent);
+    border-radius: 10px; padding: 16px 18px; margin: 20px 0;
+    font-size: 15.5px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { text-align: center; color: var(--sub); font-size: 13px; margin-top: 34px; }
+  [data-lang] { display: none; }
+  [data-lang].shown { display: block; }
+  @media (max-width: 520px) {
+    header { padding: 36px 0 24px; }
+    h1 { font-size: 25px; }
+    .card { padding: 22px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" fill="none">
+        <rect x="3" y="7" width="26" height="8" rx="4" fill="#fff" fill-opacity=".95"/>
+        <circle cx="11" cy="22" r="5" fill="#fff" fill-opacity=".9"/>
+        <circle cx="22" cy="22" r="5" fill="#2f3136" fill-opacity=".85"/>
+      </svg>
+    </div>
+    <h1 data-lang="zh">菜岛 MenuStack · 隐私政策</h1>
+    <h1 data-lang="en">MenuStack · Privacy Policy</h1>
+    <div class="meta" data-lang="zh">生效日期：2026 年 12 月 24 日</div>
+    <div class="meta" data-lang="en">Effective: December 24, 2026</div>
+    <div class="langbar">
+      <button type="button" data-set-lang="zh">中文</button>
+      <button type="button" data-set-lang="en">English</button>
+    </div>
+  </header>
+
+  <!-- 中文 -->
+  <div class="card" data-lang="zh">
+    <div class="callout">
+      <strong>一句话总结：</strong>菜岛是一款 macOS 菜单栏图标聚合与快捷启动工具。它完全在本机运行，不收集、不上传、不共享你的任何个人信息，没有账号系统、没有自有服务器，也不含网络请求、统计埋点或第三方 SDK。你的收藏与设置只保存在当前设备的应用沙盒中。
+    </div>
+
+    <h2>一、我们收集哪些信息</h2>
+    <p><strong>不收集任何信息。</strong>菜岛没有账号系统，不需要注册或登录，也不要求提供姓名、电话号码、电子邮箱、住址或其他任何个人身份信息。</p>
+    <p>应用不包含广告、数据分析、用户行为追踪或第三方软件开发工具包（SDK），不会在后台向任何服务器发送你的数据。开发者无法访问你的收藏、设置或设备使用记录。</p>
+
+    <h2>二、本机存储了哪些数据</h2>
+    <p>为了让设置在你下次打开时仍然保留，菜岛会在当前设备的 macOS 应用沙盒容器内保存少量本地偏好，包括：</p>
+    <ul>
+      <li>收藏的应用列表与文件夹分组；</li>
+      <li>面板外观、大小、透明度与显示设置；</li>
+      <li>刘海快捷栏的形态、显示模式、常规显示数量与自由拖拽位置；</li>
+      <li>新手引导的显示状态。</li>
+    </ul>
+    <p>这些数据仅用于本应用自身的功能记忆，不写入系统其他位置，不上传云端，也不会与其他应用共享。卸载菜岛会一并删除这些本地数据，且无法恢复。</p>
+
+    <h2>三、我们使用的系统接口</h2>
+    <p>菜岛使用 macOS 公开接口读取本机已安装应用的基本信息（名称、图标、路径与运行状态），并在你点击图标时通过系统公开的启动接口打开对应应用。具体边界如下：</p>
+    <ul>
+      <li><strong>不控制其他应用：</strong>菜岛不隐藏、移动或修改其他应用的菜单栏图标，只在自己的面板中聚合展示你主动收藏的应用；</li>
+      <li><strong>不读取其他应用的内容：</strong>不访问其他应用的消息、文档、数据库或偏好设置，不读取剪贴板、相册、通讯录或位置信息；</li>
+      <li><strong>不请求高权限：</strong>不申请辅助功能（Accessibility）、屏幕录制、自动化（Apple Events）或输入监听权限；</li>
+      <li><strong>遵守沙盒：</strong>应用启用 macOS App Sandbox，仅拥有运行所需的最小权限，不申请文件选择或网络访问等额外权限。</li>
+    </ul>
+
+    <h2>四、网络与第三方服务</h2>
+    <p>菜岛的全部功能均可离线使用，不发起任何网络请求，也不集成第三方统计、广告、登录或支付服务。应用不存在向开发者或第三方共享数据的情形。</p>
+    <p>若你在设置中点击系统设置或隐私政策等外部链接，将由 macOS 系统浏览器打开对应页面；菜岛本身不参与该页面的数据往来，相关页面遵循其提供方的隐私政策。</p>
+
+    <h2>五、儿童隐私</h2>
+    <p>菜岛不面向 13 岁以下的儿童，也不会有意收集任何儿童的个人信息。如果你认为儿童向我们提供了个人信息，请通过下方方式联系我们，我们会尽快处理。</p>
+
+    <h2>六、数据的删除与控制</h2>
+    <p>数据始终由你掌控，可以随时自行管理：</p>
+    <ul>
+      <li>在菜岛面板中移除收藏应用、调整文件夹分组；</li>
+      <li>在「设置」中关闭快捷栏、调整外观或重置使用状态；</li>
+      <li>直接卸载应用，删除沙盒内的全部本机偏好数据。</li>
+    </ul>
+    <p>我们没有能力访问、查看、导出或恢复你设备中的这些数据。</p>
+
+    <h2>七、隐私政策的更新</h2>
+    <p>如果未来版本的功能变化涉及数据处理方式，我们会先更新本页面，并在应用内提供最新的隐私政策链接。更新后的政策自页面标注的生效日期起适用。</p>
+
+    <h2>八、联系我们</h2>
+    <p>如果你对本隐私政策有任何疑问、意见或需要协助，可以通过以下官方支持邮箱联系我们：</p>
+    <p><a href="mailto:xiaokelife@gmail.com">xiaokelife@gmail.com</a></p>
+    <p>也可以在开发者 GitHub 主页通过公开 Issue 反馈：</p>
+    <p><a href="https://github.com/terencetian" target="_blank" rel="noopener">github.com/terencetian</a></p>
+  </div>
+
+  <!-- English -->
+  <div class="card" data-lang="en">
+    <div class="callout">
+      <strong>In short:</strong> MenuStack is a macOS menu bar aggregator and quick-launch utility. It runs entirely on your Mac, does not collect, upload, or share any personal information, has no account system or server of its own, and contains no network requests, analytics, or third-party SDKs. Your favorites and preferences stay in this device's app sandbox.
+    </div>
+
+    <h2>1. What information we collect</h2>
+    <p><strong>None.</strong> MenuStack has no account system: no registration or sign-in is required, and we never ask for your name, phone number, email address, home address, or any other personal identifier.</p>
+    <p>The app contains no advertising, analytics, user-behavior tracking, or third-party SDKs, and never sends your data to any server in the background. The developer cannot access your favorites, settings, or usage records.</p>
+
+    <h2>2. What is stored locally</h2>
+    <p>To remember your setup the next time you open the app, MenuStack stores a small set of preferences in its macOS App Sandbox container on this device:</p>
+    <ul>
+      <li>Your favorite apps and folder groups;</li>
+      <li>Panel appearance, size, transparency, and display settings;</li>
+      <li>Notch shortcut bar form, display mode, regular icon count, and free-drag position;</li>
+      <li>Whether the first-run guide has been shown.</li>
+    </ul>
+    <p>These are used only by MenuStack itself, are never written elsewhere on your system, never uploaded, and never shared with other apps. Uninstalling MenuStack deletes all of this local data permanently.</p>
+
+    <h2>3. System interfaces we use</h2>
+    <p>MenuStack uses public macOS APIs to read basic information about apps installed on your Mac (name, icon, path, and running state) and to launch an app through public system APIs when you click its icon. The boundaries are:</p>
+    <ul>
+      <li><strong>We do not control other apps:</strong> MenuStack does not hide, move, or modify other apps' menu bar items; it only displays the apps you explicitly favorite inside its own panel;</li>
+      <li><strong>We do not read other apps' content:</strong> no access to messages, documents, databases, or preferences of other apps, and no access to your clipboard, photos, contacts, or location;</li>
+      <li><strong>No elevated permissions:</strong> we do not request Accessibility, Screen Recording, Automation (Apple Events), or input-monitoring permissions;</li>
+      <li><strong>Sandboxed:</strong> the app enables macOS App Sandbox with only the minimal entitlements required to run, with no file-picker or network entitlements.</li>
+    </ul>
+
+    <h2>4. Network and third-party services</h2>
+    <p>All features work offline. MenuStack makes no network requests and integrates no third-party analytics, advertising, sign-in, or payment services. Your data is never shared with the developer or any third party.</p>
+    <p>If you open an external link such as System Settings or this privacy policy from the app, it is opened by the macOS system browser; MenuStack is not involved in the data exchange on that page, which is governed by its provider's privacy policy.</p>
+
+    <h2>5. Children's privacy</h2>
+    <p>MenuStack is not directed to children under 13, and we do not knowingly collect any personal information from children. If you believe a child has provided us with personal information, please contact us below.</p>
+
+    <h2>6. Deleting and controlling your data</h2>
+    <p>Your data is always under your control:</p>
+    <ul>
+      <li>Remove favorite apps or edit folder groups inside the MenuStack panel;</li>
+      <li>Disable the notch shortcut bar, adjust appearance, or reset the guide state in Settings;</li>
+      <li>Uninstall the app to delete all local preference data in its sandbox.</li>
+    </ul>
+    <p>We have no ability to access, view, export, or recover this data on your device.</p>
+
+    <h2>7. Changes to this policy</h2>
+    <p>If future features change how data is handled, we will update this page first and provide the latest privacy-policy link inside the app. The updated policy applies from the effective date shown above.</p>
+
+    <h2>8. Contact us</h2>
+    <p>If you have any questions or comments about this policy, you can reach us at our official support email:</p>
+    <p><a href="mailto:xiaokelife@gmail.com">xiaokelife@gmail.com</a></p>
+    <p>You may also reach us through a public issue on the developer's GitHub page:</p>
+    <p><a href="https://github.com/terencetian" target="_blank" rel="noopener">github.com/terencetian</a></p>
+  </div>
+
+  <footer data-lang="zh">
+    © 2026 菜岛 MenuStack　·　本政策适用于 macOS 版菜岛应用
+  </footer>
+  <footer data-lang="en">
+    © 2026 MenuStack　·　This policy applies to the macOS version of MenuStack
+  </footer>
+</div>
+
+<script>
+(function () {
+  var KEY = 'menustack_privacy_lang';
+  function apply(lang) {
+    document.querySelectorAll('[data-lang]').forEach(function (el) {
+      el.classList.toggle('shown', el.getAttribute('data-lang') === lang);
+    });
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-set-lang') === lang);
+    });
+    document.documentElement.lang = (lang === 'zh') ? 'zh-CN' : 'en';
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (!saved) {
+    var pref = (navigator.language || '').toLowerCase();
+    saved = pref.indexOf('zh') === 0 ? 'zh' : 'en';
+  }
+  apply(saved);
+  document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var lang = b.getAttribute('data-set-lang');
+      apply(lang);
+      try { localStorage.setItem(KEY, lang); } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
